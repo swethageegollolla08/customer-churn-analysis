@@ -1,0 +1,25 @@
+# BigQuery SQL Analysis
+
+This folder contains the SQL analysis performed on the 10,000-row customer churn dataset using Google BigQuery.
+
+## Analysis Queries
+
+1. Overall Customer Churn Analysis
+2. Customer Data Quality Check
+3. Duplicate Customer ID Check
+4. Geography Churn Analysis
+5. Customer Activity Analysis
+6. Age Group Churn Analysis
+7. Product-Wise Churn Analysis
+8. Complaint Churn Analysis
+9. Geography Churn Ranking
+10. Customer Risk Scoring
+
+## Reusable Views
+
+- `vw_churn_overview`
+- `vw_geography_churn`
+- `vw_customer_segments`
+- `vw_customer_risk`
+
+All queries use Google BigQuery Standard SQL.
